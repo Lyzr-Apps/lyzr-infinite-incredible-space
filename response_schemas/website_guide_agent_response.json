@@ -1,0 +1,74 @@
+{
+  "agent_name": "Website Guide Agent",
+  "agent_id": "6966800d1f8ceefab6312f04",
+  "agent_purpose": "research",
+  "description": "Answers visitor questions about Lyzr platform, features, pricing, and use cases using knowledge base with sources and related topics",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "string"
+      ],
+      "related_topics": [
+        "string"
+      ],
+      "confidence": "number",
+      "suggested_action": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "Lyzr is designed to empower enterprises by automating complex workflows, streamlining business processes, and enhancing productivity through advanced AI capabilities. With Lyzr, your enterprise can leverage intelligent automation tools to optimize decision-making, extract insights from data, and build custom AI-powered solutions tailored to your unique needs. Whether you're aiming to improve operational efficiency, boost customer engagement, or accelerate innovation, Lyzr offers a comprehensive platform to help you achieve your goals.",
+      "sources": [
+        "Platform Overview",
+        "Enterprise Solutions",
+        "AI Automation Features"
+      ],
+      "related_topics": [
+        "Workflow Automation",
+        "Custom AI Solutions",
+        "Data Insights",
+        "Platform Integration"
+      ],
+      "confidence": 0.95,
+      "suggested_action": "Contact sales to discover how Lyzr can be tailored for your enterprise."
+    },
+    "metadata": {
+      "agent_name": "Website Guide Agent",
+      "timestamp": "2024-06-19T20:42:31Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-13T17:26:58.809868",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "Lyzr is designed to empower enterprises by automating complex workflows, streamlining business processes, and enhancing productivity through advanced AI capabilities. With Lyzr, your enterprise can leverage intelligent automation tools to optimize decision-making, extract insights from data, and build custom AI-powered solutions tailored to your unique needs. Whether you're aiming to improve operational efficiency, boost customer engagement, or accelerate innovation, Lyzr offers a comprehensive platform to help you achieve your goals.",
+      "sources": [
+        "Platform Overview",
+        "Enterprise Solutions",
+        "AI Automation Features"
+      ],
+      "related_topics": [
+        "Workflow Automation",
+        "Custom AI Solutions",
+        "Data Insights",
+        "Platform Integration"
+      ],
+      "confidence": 0.95,
+      "suggested_action": "Contact sales to discover how Lyzr can be tailored for your enterprise."
+    },
+    "metadata": {
+      "agent_name": "Website Guide Agent",
+      "timestamp": "2024-06-19T20:42:31Z"
+    }
+  },
+  "test_passed": true
+}

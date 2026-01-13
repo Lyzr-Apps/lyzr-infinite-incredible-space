@@ -1,0 +1,22 @@
+{
+  "step": "agent_creation_complete",
+  "agents_created": [
+    {
+      "agent_id": "6966800d1f8ceefab6312f04",
+      "name": "Website Guide Agent",
+      "type": "Independent",
+      "status": "created",
+      "schema_saved": true
+    },
+    {
+      "agent_id": "6966802ae2fc11fb41b45fd0",
+      "name": "Lead Qualification Agent",
+      "type": "Independent",
+      "status": "created",
+      "schema_saved": true
+    }
+  ],
+  "workflow_created": true,
+  "total_agents": 2,
+  "timestamp": "2026-01-13T00:00:00Z"
+}

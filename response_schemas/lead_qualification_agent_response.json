@@ -1,0 +1,66 @@
+{
+  "agent_name": "Lead Qualification Agent",
+  "agent_id": "6966802ae2fc11fb41b45fd0",
+  "agent_purpose": "recommendation",
+  "description": "Qualifies leads based on company size, use case, and timeline, creates HubSpot contacts, schedules Calendly demos, and provides recommended actions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "qualification_score": "number",
+      "qualification_level": "string",
+      "recommended_action": "string",
+      "contact_created": "boolean",
+      "demo_scheduled": "boolean",
+      "next_steps": [
+        "string"
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "qualification_score": 90,
+      "qualification_level": "high",
+      "recommended_action": "Book demo",
+      "contact_created": false,
+      "demo_scheduled": false,
+      "next_steps": [
+        "Collect your contact details (name, email, and preferred meeting time)",
+        "Book a demo with our enterprise sales team to discuss your specific finance use case and pricing"
+      ],
+      "summary": "The lead represents a 500-person finance company with interest in enterprise pricing. This is a high-value, high-intent inquiry suitable for a sales demo. Next: collect contact info and offer an immediate demo booking."
+    },
+    "metadata": {
+      "agent_name": "Lead Qualification Agent",
+      "timestamp": "2024-06-13T11:57:58Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-13T17:27:04.367145",
+  "test_message_used": "Provide sample recommendations for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "qualification_score": 90,
+      "qualification_level": "high",
+      "recommended_action": "Book demo",
+      "contact_created": false,
+      "demo_scheduled": false,
+      "next_steps": [
+        "Collect your contact details (name, email, and preferred meeting time)",
+        "Book a demo with our enterprise sales team to discuss your specific finance use case and pricing"
+      ],
+      "summary": "The lead represents a 500-person finance company with interest in enterprise pricing. This is a high-value, high-intent inquiry suitable for a sales demo. Next: collect contact info and offer an immediate demo booking."
+    },
+    "metadata": {
+      "agent_name": "Lead Qualification Agent",
+      "timestamp": "2024-06-13T11:57:58Z"
+    }
+  },
+  "test_passed": true
+}

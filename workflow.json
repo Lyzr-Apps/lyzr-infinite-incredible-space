@@ -1,0 +1,72 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "Website Visitor",
+        "nodeCategory": "input",
+        "position": { "x": 100, "y": 200 }
+      },
+      {
+        "id": "website_guide_agent",
+        "type": "Agent",
+        "label": "Website Guide Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6966800d1f8ceefab6312f04",
+        "agent_name": "Website Guide Agent",
+        "position": { "x": 400, "y": 100 }
+      },
+      {
+        "id": "lead_qual_agent",
+        "type": "Agent",
+        "label": "Lead Qualification Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6966802ae2fc11fb41b45fd0",
+        "agent_name": "Lead Qualification Agent",
+        "position": { "x": 400, "y": 300 }
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Response/Action",
+        "nodeCategory": "end",
+        "position": { "x": 700, "y": 200 }
+      }
+    ],
+    "edges": [
+      { "source": "user_input", "target": "website_guide_agent" },
+      { "source": "user_input", "target": "lead_qual_agent" },
+      { "source": "website_guide_agent", "target": "output_node" },
+      { "source": "lead_qual_agent", "target": "output_node" }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "6966800d1f8ceefab6312f04",
+      "name": "Website Guide Agent",
+      "type": "Independent",
+      "description": "Acts as an intelligent concierge, answering visitor questions about Lyzr's platform, features, pricing, and use cases while demonstrating conversational AI capabilities in real-time",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "has_knowledge_base": true,
+      "rag_id": "69667fbc6fb72ada27eba096",
+      "rag_name": "lyzrwebsitedocumentationru1x",
+      "trigger": "Chat widget click (all pages)"
+    },
+    {
+      "agent_id": "6966802ae2fc11fb41b45fd0",
+      "name": "Lead Qualification Agent",
+      "type": "Independent",
+      "description": "Engages high-intent visitors, qualifies them based on company size, use case, and timeline, then routes to appropriate sales resources or books demos",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "tools": ["HubSpot", "Calendly"],
+      "trigger": "Talk to Sales button on Pricing/Enterprise pages"
+    }
+  ]
+}
